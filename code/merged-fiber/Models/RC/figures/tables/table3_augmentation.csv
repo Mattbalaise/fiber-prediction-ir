@@ -1,0 +1,7 @@
+model,training,R2_test,MAE_test,RMSE_test,R2_train
+ANN,with augmentation,0.690 ± 0.325,2.831 ± 1.042,4.124 ± 2.250,0.970 ± 0.007
+Linear regression,with augmentation,0.400 ± 0.153,5.316 ± 0.522,6.301 ± 0.780,0.493 ± 0.003
+Random Forest,with augmentation,0.934 ± 0.020,1.652 ± 0.234,2.081 ± 0.340,0.970 ± 0.002
+Random Forest,without augmentation,0.934 ± 0.019,1.648 ± 0.221,2.094 ± 0.304,0.973 ± 0.008
+XGBoost,with augmentation,0.926 ± 0.025,1.763 ± 0.321,2.208 ± 0.384,0.972 ± 0.006
+XGBoost,without augmentation,0.931 ± 0.017,1.698 ± 0.232,2.133 ± 0.280,0.974 ± 0.005

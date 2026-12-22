@@ -1,5 +1,5 @@
-seed,learning_rate,batch_size,r2_val
-5650,0.002,8,0.6025520443916321
-7575,0.0003,16,0.7487026810646057
-5059,0.0003,8,0.7880994200706481
-9578,0.0003,16,0.7657140016555786
+seed,learning_rate,batch_size,r2_val,target,feature_columns
+5650,0.002,4,0.7473352301777159,CS (Mpa),"[""chanvre 5"", ""chanvre 15"", ""bambou 5"", ""bambou 15"", ""lin 5"", ""lin 6"", ""lin 15"", ""miscanthus 5"", ""miscanthus 15"", ""Days"", ""Slump (mm)"", ""Air occluded (%)"", ""Volumic mass (kg/m3)"", ""Aspect ratio (L/D) soft fibers"", ""Aspect ratio (L/D) rigid fibers"", ""Absorption coefficient t=2880s soft fibers"", ""Absorption coefficient t=2880s rigid fibers""]"
+7575,0.002,16,0.8573947623930328,CS (Mpa),"[""chanvre 5"", ""chanvre 15"", ""bambou 5"", ""bambou 15"", ""lin 5"", ""lin 6"", ""lin 15"", ""miscanthus 5"", ""miscanthus 15"", ""Days"", ""Slump (mm)"", ""Air occluded (%)"", ""Volumic mass (kg/m3)"", ""Aspect ratio (L/D) soft fibers"", ""Aspect ratio (L/D) rigid fibers"", ""Absorption coefficient t=2880s soft fibers"", ""Absorption coefficient t=2880s rigid fibers""]"
+5059,0.0008,16,0.9004149024645335,CS (Mpa),"[""chanvre 5"", ""chanvre 15"", ""bambou 5"", ""bambou 15"", ""lin 5"", ""lin 6"", ""lin 15"", ""miscanthus 5"", ""miscanthus 15"", ""Days"", ""Slump (mm)"", ""Air occluded (%)"", ""Volumic mass (kg/m3)"", ""Aspect ratio (L/D) soft fibers"", ""Aspect ratio (L/D) rigid fibers"", ""Absorption coefficient t=2880s soft fibers"", ""Absorption coefficient t=2880s rigid fibers""]"
+9578,0.002,4,0.8869917148021885,CS (Mpa),"[""chanvre 5"", ""chanvre 15"", ""bambou 5"", ""bambou 15"", ""lin 5"", ""lin 6"", ""lin 15"", ""miscanthus 5"", ""miscanthus 15"", ""Days"", ""Slump (mm)"", ""Air occluded (%)"", ""Volumic mass (kg/m3)"", ""Aspect ratio (L/D) soft fibers"", ""Aspect ratio (L/D) rigid fibers"", ""Absorption coefficient t=2880s soft fibers"", ""Absorption coefficient t=2880s rigid fibers""]"
