@@ -7,6 +7,6 @@
         "test_size": 0.2,
         "random_state": 42
     },
-    "target": "CS (Mpa)",
-    "file_name": "3_rc_training_data"
+    "target": "FS (Mpa)",
+    "file_name": "3_rf_training_data"
 }
