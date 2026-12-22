@@ -2,7 +2,7 @@
 
 Use the files in `pdf/` for the article (vector) and those in `png/` (300 dpi) for Word or slides. Tables are in `tables/`.
 
-All scores are computed on measured (non-synthetic) samples only, over 4 random train/test splits ("seeds") grouped by formulation: no formulation appears in both training and test sets. Values are mean ± standard deviation over the 4 seeds. Unless stated otherwise, models are trained on measured and synthetic data.
+All scores are computed on measured (non-synthetic) samples only, over 4 random train/test splits ("seeds") grouped by formulation: no formulation appears in both training and test sets. Values are mean ± standard deviation over the 4 seeds. Unless stated otherwise, models are trained on measured and synthetic data; hyperparameters are selected by 5-fold cross-validation grouped by formulation and scored on measured samples only.
 
 ## Main figures
 

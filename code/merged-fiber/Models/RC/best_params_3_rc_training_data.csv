@@ -6,7 +6,7 @@ seed,model,max_depth,max_features,min_samples_leaf,min_samples_split,n_estimator
 7575,XGBoost,3.0,,,,200.0,0.7,0.03,3.0,1.0,
 7575,ANN,,,,,,,0.002,,,16.0
 5059,Random Forest,6.0,0.7,2.0,10.0,500.0,,,,,
-5059,XGBoost,3.0,,,,400.0,0.7,0.03,3.0,1.0,
+5059,XGBoost,3.0,,,,400.0,0.7,0.03,3.0,0.8,
 5059,ANN,,,,,,,0.0008,,,16.0
 9578,Random Forest,6.0,0.7,1.0,2.0,500.0,,,,,
 9578,XGBoost,3.0,,,,200.0,0.7,0.03,3.0,0.8,
